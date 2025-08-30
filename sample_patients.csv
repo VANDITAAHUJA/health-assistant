@@ -1,0 +1,11 @@
+age,gender,temperature_c,heart_rate,bp_sys,cough,fever,sore_throat,shortness_of_breath,chest_pain,fatigue,headache,nausea,diarrhea,loss_of_smell,itchy_eyes,joint_pain,rash,travel_recent,smoker,diabetic,disease
+22,F,37.8,84,112,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,Common Cold
+29,M,38.6,92,118,1,1,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Flu
+41,M,37.1,76,122,0,0,0,0,0,0,1,1,1,0,0,0,0,0,1,1,Migraine
+35,F,39.0,98,116,1,1,1,1,0,1,1,0,0,1,0,0,0,1,0,0,COVID-19 (suspected)
+47,M,37.2,72,128,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,Allergy
+53,M,37.4,110,130,0,0,0,1,1,1,0,0,0,0,0,1,0,0,1,Cardiac Issue (see doctor)
+30,F,36.9,70,110,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,Gastroenteritis
+26,F,37.5,88,114,1,1,1,0,0,1,1,0,0,0,1,1,0,0,0,0,Seasonal Allergy
+60,M,38.2,102,140,0,1,0,1,1,1,0,0,0,0,0,1,0,0,1,Flu
+44,F,37.0,78,126,0,0,0,0,1,0,1,0,0,0,0,1,0,0,1,Migraine
